@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Rahasia & konfigurasi lokal
+.env
+.env.*
+
+# Database lokal (dibuat ulang otomatis oleh seeder saat aplikasi dijalankan)
+*.db
+*.sqlite3
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Arsip
+*.log
+*.zip

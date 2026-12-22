@@ -1,0 +1,28 @@
+[project]
+name = "nalar-id"
+version = "1.0.0"
+description = "Backend Python Nalar ID: platform belajar SD kelas 1-6 dengan penerapan 4 pilar OOP"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "C4", "PIE", "RET", "I"]
+ignore = ["B905"]  # zip() tanpa strict: panjang yang berbeda memang ditangani di kode
+
+[tool.ruff.lint.per-file-ignores]
+# Bank soal & tabel peta OOP berisi teks panjang (soal, label) yang lebih mudah dibaca bila tidak dipotong.
+"repositories/bank_soal/*" = ["E501"]
+"tools/peta_oop.py" = ["E501"]
+# Skema SQL contoh database lama di test ditulis apa adanya.
+"tests/test_kurikulum.py" = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"

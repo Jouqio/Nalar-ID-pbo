@@ -1,0 +1,5 @@
+# Versi minimum = versi yang sudah menambal CVE yang diketahui (audit Desember 2026)
+Flask>=3.1.1          # CVE-2025-47278
+Werkzeug>=3.1.9       # CVE-2026-102598, CVE-2026-27199, CVE-2026-21860 (safe_join di Windows)
+PyMySQL>=1.1.1        # MySQL/MariaDB (Laragon) — opsional; CVE-2024-36039 ditambal di 1.1.1
+pytest>=8.0

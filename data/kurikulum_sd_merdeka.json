@@ -1,0 +1,2172 @@
+{
+  "versi": "2026-12-14",
+  "struktur": {
+    "sumber_regulasi": [
+      "Permendikbudristek No. 12 Tahun 2024 (Kurikulum pada PAUD, Dikdas, Dikmen)",
+      "Permendikdasmen No. 13 Tahun 2025 (perubahan atas Permendikbudristek 12/2024: KKA pilihan mulai kelas 5, Bahasa Inggris wajib mulai kelas 3 pada 2027/2028)"
+    ],
+    "fase": {
+      "A": [
+        1,
+        2
+      ],
+      "B": [
+        3,
+        4
+      ],
+      "C": [
+        5,
+        6
+      ]
+    },
+    "jenis_sekolah": {
+      "negeri": {
+        "label": "SD Negeri (umum)",
+        "informatika": false
+      },
+      "swasta": {
+        "label": "SD Swasta (umum)",
+        "informatika": false
+      },
+      "ypk": {
+        "label": "SD YPK (Yayasan Pupuk Kaltim)",
+        "informatika": true
+      },
+      "vidatra": {
+        "label": "SD YPVDP / Vidatra (Yayasan Pendidikan Vidya Dahana Patra)",
+        "informatika": true
+      }
+    },
+    "mapel": {
+      "pendidikan_agama": {
+        "label": "Pendidikan Agama dan Budi Pekerti",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib",
+        "varian": [
+          "islam",
+          "kristen",
+          "katolik",
+          "hindu",
+          "buddha",
+          "khonghucu",
+          "kepercayaan"
+        ],
+        "konten_tersedia": [
+          "islam"
+        ]
+      },
+      "pendidikan_pancasila": {
+        "label": "Pendidikan Pancasila",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib"
+      },
+      "bahasa_indonesia": {
+        "label": "Bahasa Indonesia",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib"
+      },
+      "matematika": {
+        "label": "Matematika",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib"
+      },
+      "ipas": {
+        "label": "IPAS",
+        "kelas": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib"
+      },
+      "pjok": {
+        "label": "PJOK",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib"
+      },
+      "seni_budaya": {
+        "label": "Seni dan Budaya",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "wajib",
+        "cabang": [
+          "seni_musik",
+          "seni_rupa",
+          "seni_tari",
+          "seni_teater"
+        ],
+        "aturan": "Sekolah menyediakan minimal 1 cabang; siswa memilih 1."
+      },
+      "muatan_lokal": {
+        "label": "Muatan Lokal",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "pilihan_daerah",
+        "aturan": "Maks. 2 JP/minggu (72 JP/tahun). Isi ditetapkan daerah/sekolah — dikelola admin."
+      },
+      "informatika": {
+        "label": "Informatika",
+        "kelas": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "muatan_tambahan_sekolah",
+        "hanya_untuk": [
+          "ypk",
+          "vidatra"
+        ]
+      },
+      "bahasa_inggris": {
+        "label": "Bahasa Inggris",
+        "kelas": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "sifat": "pilihan",
+        "aturan": "Pilihan hingga 2026/2027; wajib mulai kelas 3 pada 2027/2028.",
+        "aktif_default": false
+      },
+      "kka": {
+        "label": "Koding dan Kecerdasan Artifisial",
+        "kelas": [
+          5,
+          6
+        ],
+        "sifat": "pilihan",
+        "aturan": "Mapel pilihan mulai kelas 5 (2 JP/minggu). Untuk YPK/Vidatra materinya digabung ke Informatika.",
+        "aktif_default": false
+      }
+    }
+  },
+  "buku": {
+    "matematika": {
+      "1": {
+        "judul": "Matematika untuk SD/MI Kelas I",
+        "penulis": "Dara Retno Wulan, Rasfaniwaty",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Ayo Membilang sampai dengan 10"
+          },
+          {
+            "no": 2,
+            "judul": "Penjumlahan sampai dengan 10"
+          },
+          {
+            "no": 3,
+            "judul": "Pengurangan sampai dengan 10"
+          },
+          {
+            "no": 4,
+            "judul": "Mengenal Bentuk"
+          },
+          {
+            "no": 5,
+            "judul": "Ayo Membilang sampai dengan 20"
+          },
+          {
+            "no": 6,
+            "judul": "Penjumlahan dan Pengurangan sampai dengan 20"
+          },
+          {
+            "no": 7,
+            "judul": "Mengukur Panjang Benda"
+          },
+          {
+            "no": 8,
+            "judul": "Mengenal Diagram"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Matematika untuk SD/MI Kelas II",
+        "penulis": "Dara Retno Wulan, Rasfaniwaty",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Ayo Membilang sampai dengan 50"
+          },
+          {
+            "no": 2,
+            "judul": "Penjumlahan dan Pengurangan"
+          },
+          {
+            "no": 3,
+            "judul": "Bentuk di Sekitar Kita"
+          },
+          {
+            "no": 4,
+            "judul": "Posisi Benda dan Pola di Sekitar Kita"
+          },
+          {
+            "no": 5,
+            "judul": "Pecahan"
+          },
+          {
+            "no": 6,
+            "judul": "Pengukuran (Berat, Waktu)"
+          },
+          {
+            "no": 7,
+            "judul": "Ayo Membilang sampai dengan 100"
+          },
+          {
+            "no": 8,
+            "judul": "Berbagai Diagram"
+          }
+        ]
+      },
+      "3": {
+        "judul": "Matematika untuk SD/MI Kelas III",
+        "penulis": "Susanto, Arika Indah Kristiana, Arif Fatahillah, Eko Waluyo, Ridho Alfarisi, Hobri",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bilangan Cacah sampai 1.000"
+          },
+          {
+            "no": 2,
+            "judul": "Kalimat Matematika"
+          },
+          {
+            "no": 3,
+            "judul": "Pengukuran Panjang dan Berat"
+          },
+          {
+            "no": 4,
+            "judul": "Unsur-Unsur Bangun Datar"
+          },
+          {
+            "no": 5,
+            "judul": "Penyajian Data dalam Tabel"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Matematika untuk SD/MI Kelas IV",
+        "penulis": "Hobri, dkk.",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bilangan Cacah sampai 10.000"
+          },
+          {
+            "no": 2,
+            "judul": "Pecahan"
+          },
+          {
+            "no": 3,
+            "judul": "Pola Gambar dan Pola Bilangan"
+          },
+          {
+            "no": 4,
+            "judul": "Pengukuran Luas dan Volume"
+          },
+          {
+            "no": 5,
+            "judul": "Bangun Datar"
+          },
+          {
+            "no": 6,
+            "judul": "Piktogram dan Diagram Batang"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Matematika untuk SD/MI Kelas V",
+        "penulis": "Meita Fitrianawati, Ika Surtiani, Ait Istiandaru",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bilangan Cacah Sampai 100.000"
+          },
+          {
+            "no": 2,
+            "judul": "KPK dan FPB"
+          },
+          {
+            "no": 3,
+            "judul": "Bilangan Pecahan"
+          },
+          {
+            "no": 4,
+            "judul": "Keliling Bangun Datar"
+          },
+          {
+            "no": 5,
+            "judul": "Luas Daerah Bangun Datar"
+          },
+          {
+            "no": 6,
+            "judul": "Sudut"
+          },
+          {
+            "no": 7,
+            "judul": "Membandingkan Ciri-Ciri Bangun Datar"
+          },
+          {
+            "no": 8,
+            "judul": "Data"
+          },
+          {
+            "no": 9,
+            "judul": "Bilangan Cacah Sampai 1.000.000"
+          }
+        ]
+      },
+      "6": {
+        "judul": "Matematika untuk SD/MI Kelas VI",
+        "penulis": "Dicky Susanto, Savitri Sihombing, Ambarsari Kusuma Wardani, Ummy Salmah, Eunice Salim",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Pecahan dan Desimal"
+          },
+          {
+            "no": 2,
+            "judul": "Rasio"
+          },
+          {
+            "no": 3,
+            "judul": "Kubus dan Balok"
+          },
+          {
+            "no": 4,
+            "judul": "Peluang"
+          }
+        ]
+      }
+    },
+    "bahasa_indonesia": {
+      "1": {
+        "judul": "Bahasa Indonesia: Aku Bisa! untuk SD/MI Kelas I (Edisi Revisi)",
+        "penulis": "Sofie Dewayani",
+        "tahun": 2023,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bunyi Apa?"
+          },
+          {
+            "no": 2,
+            "judul": "Ayo, Bermain!"
+          },
+          {
+            "no": 3,
+            "judul": "Awas Kuman!"
+          },
+          {
+            "no": 4,
+            "judul": "Aku Bisa!"
+          },
+          {
+            "no": 5,
+            "judul": "Teman Baru"
+          },
+          {
+            "no": 6,
+            "judul": "Temanku Berbeda"
+          },
+          {
+            "no": 7,
+            "judul": "Aku Ingin"
+          },
+          {
+            "no": 8,
+            "judul": "Di Sekitar Rumah"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Bahasa Indonesia: Keluargaku Unik untuk SD/MI Kelas II",
+        "penulis": "Widjati Hartiningtyas, Eni Priyanti",
+        "tahun": 2021,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mengenal Perasaan"
+          },
+          {
+            "no": 2,
+            "judul": "Menjaga Kesehatan"
+          },
+          {
+            "no": 3,
+            "judul": "Berhati-hati di Mana Saja"
+          },
+          {
+            "no": 4,
+            "judul": "Keluargaku Unik"
+          },
+          {
+            "no": 5,
+            "judul": "Berteman dalam Keragaman"
+          },
+          {
+            "no": 6,
+            "judul": "Bijak Memakai Uang"
+          },
+          {
+            "no": 7,
+            "judul": "Sayang Lingkungan"
+          },
+          {
+            "no": 8,
+            "judul": "Hobi yang Jadi Prestasi"
+          }
+        ],
+        "catatan": "Ada Edisi Revisi 2024; cocokkan judul bab bila sekolah memakai edisi revisi."
+      },
+      "3": {
+        "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
+        "penulis": "Anna Farida K., Helva Nurhidayah",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Ayo, Main!"
+          },
+          {
+            "no": 2,
+            "judul": "Kawan Seiring"
+          },
+          {
+            "no": 3,
+            "judul": "Pengobar Semangat"
+          },
+          {
+            "no": 4,
+            "judul": "Senyum di Sekitarku"
+          },
+          {
+            "no": 5,
+            "judul": "Bola-Bola Cokelat"
+          },
+          {
+            "no": 6,
+            "judul": "Tersesat"
+          },
+          {
+            "no": 7,
+            "judul": "Aku dan si Merah"
+          },
+          {
+            "no": 8,
+            "judul": "Sahabat dari Seberang"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Bahasa Indonesia: Lihat Sekitar untuk SD/MI Kelas IV (Edisi Revisi)",
+        "penulis": "Eva Yulia Nukman, Cicilia Erni Setyowati",
+        "tahun": 2023,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Sudah Besar"
+          },
+          {
+            "no": 2,
+            "judul": "Di Bawah Atap"
+          },
+          {
+            "no": 3,
+            "judul": "Lihat Sekitar"
+          },
+          {
+            "no": 4,
+            "judul": "Meliuk dan Menerjang"
+          },
+          {
+            "no": 5,
+            "judul": "Bertukar dan Membayar"
+          },
+          {
+            "no": 6,
+            "judul": "Satu Titik"
+          },
+          {
+            "no": 7,
+            "judul": "Asal-Usul"
+          },
+          {
+            "no": 8,
+            "judul": "Sehatlah Ragaku"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Bahasa Indonesia: Bergerak Bersama untuk SD/MI Kelas V",
+        "penulis": "Evy Verawaty, Zulqarnain",
+        "tahun": 2021,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aku yang Unik"
+          },
+          {
+            "no": 2,
+            "judul": "Buku Jendela Dunia"
+          },
+          {
+            "no": 3,
+            "judul": "Ekspresi Diri Melalui Hobi"
+          },
+          {
+            "no": 4,
+            "judul": "Belajar Berwirausaha"
+          },
+          {
+            "no": 5,
+            "judul": "Menjadi Warga Dunia"
+          }
+        ],
+        "catatan": "Ada Edisi Revisi 2024 (Maya Lestari Gusfitri, Zulqarnain); cocokkan bab."
+      },
+      "6": {
+        "judul": "Bahasa Indonesia: Anak-Anak yang Mengubah Dunia untuk SD/MI Kelas VI",
+        "penulis": "Ade Kumalasari, Latifah",
+        "tahun": 2022,
+        "sumber_url": "https://buku.kemdikbud.go.id (cari judul buku)",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bangga Menjadi Anak Indonesia"
+          },
+          {
+            "no": 2,
+            "judul": "Musisi Indonesia di Pentas Dunia"
+          },
+          {
+            "no": 3,
+            "judul": "Taman Nasional dan Situs Warisan Dunia"
+          },
+          {
+            "no": 4,
+            "judul": "Jeda untuk Iklim"
+          },
+          {
+            "no": 5,
+            "judul": "Liburan Perpisahan Kelas"
+          },
+          {
+            "no": 6,
+            "judul": "Aman di Dunia Maya"
+          },
+          {
+            "no": 7,
+            "judul": "Aku Bisa Berempati"
+          },
+          {
+            "no": 8,
+            "judul": "Anak-Anak yang Mengubah Dunia"
+          }
+        ]
+      }
+    },
+    "pendidikan_pancasila": {
+      "1": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas I",
+        "penulis": "Canny Ilmiati, Etika Indah Febriani, Elisa Seftriyana",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BS-KLS-I.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aku dan Teman-Temanku"
+          },
+          {
+            "no": 2,
+            "judul": "Aku Patuh Pada Aturan"
+          },
+          {
+            "no": 3,
+            "judul": "Aku Mengenal Indonesia"
+          },
+          {
+            "no": 4,
+            "judul": "Aku dan Lingkunganku"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas II",
+        "penulis": "Shoia Nurun Alanur S, Resha Hadi Sucipto, Soeharti",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BS-KLS-II.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aku Patuh Aturan"
+          },
+          {
+            "no": 2,
+            "judul": "Aku Berperilaku Pancasila"
+          },
+          {
+            "no": 3,
+            "judul": "Aku dan Teman-Temanku"
+          },
+          {
+            "no": 4,
+            "judul": "Aku Peduli Lingkungan"
+          }
+        ]
+      },
+      "3": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas III",
+        "penulis": "Ressi Kartika Dewi, Kamala Rahayu Candra Sary, Hani Hanifah",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BS-KLS-III.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aku Anak Indonesia"
+          },
+          {
+            "no": 2,
+            "judul": "Aku Patuh Aturan"
+          },
+          {
+            "no": 3,
+            "judul": "Berbeda Itu Indah"
+          },
+          {
+            "no": 4,
+            "judul": "Ayo Mengenal Pancasila"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas IV",
+        "penulis": "Dede Kurniawan, Dwi Nanta Priharto, Yusnawan Lubis",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BS-KLS-IV.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mengenal Lingkungan Sekitar"
+          },
+          {
+            "no": 2,
+            "judul": "Aku Anak yang Disiplin"
+          },
+          {
+            "no": 3,
+            "judul": "Kerja Sama di Lingkunganku"
+          },
+          {
+            "no": 4,
+            "judul": "Pancasila dalam Diriku"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas V",
+        "penulis": "Adi Darma Indra, Abdul Azis, Luh Gede Maya Wirastuti Dewi",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BS-KLS-V.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Pancasila dalam Kehidupanku"
+          },
+          {
+            "no": 2,
+            "judul": "Norma dalam Kehidupanku"
+          },
+          {
+            "no": 3,
+            "judul": "Keragaman Budaya Indonesiaku"
+          },
+          {
+            "no": 4,
+            "judul": "Aku dan Lingkungan Sekitarku"
+          }
+        ]
+      },
+      "6": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas VI",
+        "penulis": "Mohamad Alwi Luti, Listia, Khristina Antariningsih",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Pendidikan-Pancasila-BS-KLS-VI.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Belajar Pancasila dengan Menyenangkan"
+          },
+          {
+            "no": 2,
+            "judul": "Mengamalkan Pancasila untuk Kebahagiaan Bersama"
+          },
+          {
+            "no": 3,
+            "judul": "Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara"
+          },
+          {
+            "no": 4,
+            "judul": "Belajar Bermusyawarah"
+          },
+          {
+            "no": 5,
+            "judul": "Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari"
+          },
+          {
+            "no": 6,
+            "judul": "Provinsiku Bagian dari Wilayah Negara Kesatuan Republik Indonesia"
+          },
+          {
+            "no": 7,
+            "judul": "Menjaga Persatuan dan Kesatuan dengan Gotong Royong"
+          }
+        ]
+      }
+    },
+    "pai_islam": {
+      "1": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I",
+        "penulis": "Muhammad Nurzakun, Joko Santoso",
+        "tahun": 2021,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/ISLAM-BS-KLS%20I.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aku Cinta Al-Qur'an"
+          },
+          {
+            "no": 2,
+            "judul": "Mengenal Rukun Iman"
+          },
+          {
+            "no": 3,
+            "judul": "Aku Suka Membaca Basmalah dan Hamdalah"
+          },
+          {
+            "no": 4,
+            "judul": "Mengenal Rukun Islam"
+          },
+          {
+            "no": 5,
+            "judul": "Nabi dan Rasul Panutanku"
+          },
+          {
+            "no": 6,
+            "judul": "Al-Qur'an Pedoman Hidupku"
+          },
+          {
+            "no": 7,
+            "judul": "Kasih Sayang terhadap Sesama"
+          },
+          {
+            "no": 8,
+            "judul": "Aku Suka Berterima Kasih dan Disiplin"
+          },
+          {
+            "no": 9,
+            "judul": "Membiasakan Hidup Bersih"
+          },
+          {
+            "no": 10,
+            "judul": "Nabi Adam a.s. Manusia Pertama"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II",
+        "penulis": "A. Zainal Abidin, Siti Kusrini",
+        "tahun": 2021,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Islam-BS-KLS-II.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Ayo Belajar Al-Qur'an"
+          },
+          {
+            "no": 2,
+            "judul": "Mari Mengenal Allah Swt."
+          },
+          {
+            "no": 3,
+            "judul": "Ayo Berperilaku Terpuji"
+          },
+          {
+            "no": 4,
+            "judul": "Alhamdulillah, Aku Bisa Salat"
+          },
+          {
+            "no": 5,
+            "judul": "Asyiknya Belajar Kisah Nabi Nuh a.s."
+          },
+          {
+            "no": 6,
+            "judul": "Senang Bisa Membaca Al-Qur'an"
+          },
+          {
+            "no": 7,
+            "judul": "Mari Mengenal Malaikat-Malaikat Allah"
+          },
+          {
+            "no": 8,
+            "judul": "Aku Senang Bisa Berakhlak Terpuji"
+          },
+          {
+            "no": 9,
+            "judul": "Ayo Zikir dan Doa Setelah Salat"
+          },
+          {
+            "no": 10,
+            "judul": "Asyiknya Belajar Kisah Ayah Para Nabi"
+          }
+        ]
+      },
+      "3": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+        "penulis": "Moh. Ghozali, Erwin Wasti",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Islam_BS_KLS_III.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Asyiknya Belajar Surah Al-'Alaq"
+          },
+          {
+            "no": 2,
+            "judul": "Ayo Mengenal Tuhan Kita"
+          },
+          {
+            "no": 3,
+            "judul": "Perilaku Terpuji Adalah Kepribadianku"
+          },
+          {
+            "no": 4,
+            "judul": "Aku Bangga Mampu Berpuasa"
+          },
+          {
+            "no": 5,
+            "judul": "Aku Suka Belajar Sejarah Islam"
+          },
+          {
+            "no": 6,
+            "judul": "Senangnya Belajar Hadis"
+          },
+          {
+            "no": 7,
+            "judul": "Ayo Beriman Kepada Kitab-Kitab Allah Swt."
+          },
+          {
+            "no": 8,
+            "judul": "Aku Senang Berkalimah Tayyibah"
+          },
+          {
+            "no": 9,
+            "judul": "Senangnya Salat Rawatib"
+          },
+          {
+            "no": 10,
+            "judul": "Nabi Muhammad saw. Rasulku"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas IV",
+        "penulis": "Ahmad Faozan, Jamaluddin",
+        "tahun": 2021,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Islam-BS-KLS-IV.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mari Kita Mengaji dan Mengkaji Q.S. Al-Hujurat/49:13 dan Hadis tentang Keragaman"
+          },
+          {
+            "no": 2,
+            "judul": "Teladan Mulia Asmaulhusna"
+          },
+          {
+            "no": 3,
+            "judul": "Indahnya Saling Menghargai dalam Keragaman"
+          },
+          {
+            "no": 4,
+            "judul": "Menyambut Usia Balig"
+          },
+          {
+            "no": 5,
+            "judul": "Kisah Hijrah Nabi Muhammad saw. ke Madinah"
+          },
+          {
+            "no": 6,
+            "judul": "Mari Mengaji dan Mengkaji Q.S. At-Tin dan Hadis tentang Silaturahmi"
+          },
+          {
+            "no": 7,
+            "judul": "Beriman Kepada Rasul-Rasul Allah"
+          },
+          {
+            "no": 8,
+            "judul": "Aku Anak Saleh"
+          },
+          {
+            "no": 9,
+            "judul": "Mengenal Salat Jumat, Duha dan Tahajud"
+          },
+          {
+            "no": 10,
+            "judul": "Kisah Nabi Muhammad saw. Membangun Kota Madinah"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas V",
+        "penulis": "Soleh Baedowi, Hairil Muhammad Anwar",
+        "tahun": 2021,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Islam-BS-KLS-V.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Menyayangi Anak Yatim"
+          },
+          {
+            "no": 2,
+            "judul": "Lebih Dekat Dengan Nama-Nama Allah"
+          },
+          {
+            "no": 3,
+            "judul": "Aku Anak Saleh"
+          },
+          {
+            "no": 4,
+            "judul": "Hidup Lapang Dengan Berbagi"
+          },
+          {
+            "no": 5,
+            "judul": "Meneladani Perjuangan Rasulullah"
+          },
+          {
+            "no": 6,
+            "judul": "Hidup Damai dalam Kebersamaan"
+          },
+          {
+            "no": 7,
+            "judul": "Ketika Berhentinya Kehidupan"
+          },
+          {
+            "no": 8,
+            "judul": "Senangnya Berteman"
+          },
+          {
+            "no": 9,
+            "judul": "Ibadah Haji dan Kurban"
+          },
+          {
+            "no": 10,
+            "judul": "Perjuangan Khulafaurrasyidin"
+          }
+        ],
+        "catatan": "Daftar bab diambil dari Daftar Isi Buku Panduan Guru PAI SD Kelas V (Islam-BG-KLS-V.pdf), diverifikasi 2026-12-14."
+      },
+      "6": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas VI",
+        "penulis": "Nazirwan, Kholili Abdullah",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Islam_BS_KLS_VI.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Belajar Al-Qur'an dan Hadis"
+          },
+          {
+            "no": 2,
+            "judul": "Allah Swt. Maha Segalanya"
+          },
+          {
+            "no": 3,
+            "judul": "Hidup Damai dengan Saling Memaafkan"
+          },
+          {
+            "no": 4,
+            "judul": "Hukum Halal dan Haram"
+          },
+          {
+            "no": 5,
+            "judul": "Jasa Khulafaurrasyidin untuk Dunia"
+          },
+          {
+            "no": 6,
+            "judul": "Mengaji Al-Qur'an Surah Al-A'la"
+          },
+          {
+            "no": 7,
+            "judul": "Indahnya Ketetapan Allah"
+          },
+          {
+            "no": 8,
+            "judul": "Peduli Lingkungan"
+          },
+          {
+            "no": 9,
+            "judul": "Mengamalkan Puasa Sunah"
+          },
+          {
+            "no": 10,
+            "judul": "Meneladani Jasa Khalifah Usman Bin Affan dan Ali Bin Abi Talib"
+          }
+        ]
+      }
+    },
+    "pjok": {
+      "1": {
+        "judul": "Panduan Guru PJOK untuk SD/MI Kelas I (Edisi Revisi)",
+        "penulis": "Umi Hariyani, Puji Rahayu",
+        "tahun": 2024,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/PJOK_R_BG_KLS_I.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Asyiknya Gerak di Tempat"
+          },
+          {
+            "no": 2,
+            "judul": "Serunya Gerak Berpindah Tempat"
+          },
+          {
+            "no": 3,
+            "judul": "Bergerak Menggunakan Benda"
+          },
+          {
+            "no": 4,
+            "judul": "Bermain Bersama"
+          },
+          {
+            "no": 5,
+            "judul": "Sehat dan Bugar"
+          },
+          {
+            "no": 6,
+            "judul": "Sehat dan Aman"
+          }
+        ],
+        "catatan": "Buku Panduan Guru (PJOK SD umumnya hanya terbit BG)."
+      },
+      "2": {
+        "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas II",
+        "penulis": "Muhajir, Zelda Raushanfikri",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/PJOK-BG-KLS-II-Baru.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aktivitas Pola Gerak Dasar Lokomotor"
+          },
+          {
+            "no": 2,
+            "judul": "Aktivitas Pola Gerak Dasar Nonlokomotor"
+          },
+          {
+            "no": 3,
+            "judul": "Aktivitas Pola Gerak Dasar Manipulatif"
+          },
+          {
+            "no": 4,
+            "judul": "Aktivitas Gerak Dominan Senam"
+          },
+          {
+            "no": 5,
+            "judul": "Aktivitas Gerak Berirama"
+          },
+          {
+            "no": 6,
+            "judul": "Aktivitas Pengenalan Air"
+          },
+          {
+            "no": 7,
+            "judul": "Aktivitas Kebugaran Jasmani yang Berkaitan dengan Kesehatan"
+          },
+          {
+            "no": 8,
+            "judul": "Mengenal Bagian-Bagian Tubuh"
+          }
+        ]
+      },
+      "3": {
+        "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
+        "penulis": "Muhajir, Umi Hariyani",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/PJOK_BG_KLS_III.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aktivitas Pola Gerak Dasar Lokomotor"
+          },
+          {
+            "no": 2,
+            "judul": "Aktivitas Pola Gerak Dasar Nonlokomotor"
+          },
+          {
+            "no": 3,
+            "judul": "Aktivitas Pola Gerak Dasar Manipulatif"
+          },
+          {
+            "no": 4,
+            "judul": "Aktivitas Gerak Dominan Senam"
+          },
+          {
+            "no": 5,
+            "judul": "Aktivitas Gerak Berirama"
+          },
+          {
+            "no": 6,
+            "judul": "Aktivitas Permainan dan Olahraga di Air"
+          },
+          {
+            "no": 7,
+            "judul": "Aktivitas Kebugaran untuk Kesehatan"
+          },
+          {
+            "no": 8,
+            "judul": "Aktivitas Fisik dan Memilih Makanan Bergizi"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas IV",
+        "penulis": "Muhajir, Agus Gunawan",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/PJOK-BG-KLS-IV.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Aktivitas Variasi dan Kombinasi Pola Gerak Dasar Lokomotor"
+          },
+          {
+            "no": 2,
+            "judul": "Aktivitas Variasi dan Kombinasi Pola Gerak Dasar Non-Lokomotor"
+          },
+          {
+            "no": 3,
+            "judul": "Aktivitas Variasi dan Kombinasi Pola Gerak Dasar Manipulatif"
+          },
+          {
+            "no": 4,
+            "judul": "Aktivitas Senam"
+          },
+          {
+            "no": 5,
+            "judul": "Aktivitas Gerak Berirama"
+          },
+          {
+            "no": 6,
+            "judul": "Aktivitas Permainan dan Olahraga di Air"
+          },
+          {
+            "no": 7,
+            "judul": "Aktivitas Kebugaran yang Berkaitan dengan Kesehatan"
+          },
+          {
+            "no": 8,
+            "judul": "Kebersihan dan Kesehatan Alat Reproduksi"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Buku Panduan Guru: Anak Aktif Bergerak (PJOK Kelas V)",
+        "penulis": "George Graham, dkk. (saduran Children Moving)",
+        "tahun": 2021,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/PJOK-BG-KLS-V.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Kesadaran Ruang"
+          },
+          {
+            "no": 2,
+            "judul": "Usaha (Waktu, Kekuatan, Gerak Mengalir)"
+          },
+          {
+            "no": 3,
+            "judul": "Berpindah"
+          },
+          {
+            "no": 4,
+            "judul": "Mengejar, Berlari, Menghindar"
+          },
+          {
+            "no": 5,
+            "judul": "Menekuk, Meregang, Menggulung, dan Memutar"
+          },
+          {
+            "no": 6,
+            "judul": "Melompat dan Mendarat"
+          },
+          {
+            "no": 7,
+            "judul": "Keseimbangan"
+          },
+          {
+            "no": 8,
+            "judul": "Mengalihkan Berat dan Berguling"
+          },
+          {
+            "no": 9,
+            "judul": "Menendang dan Memvoli"
+          },
+          {
+            "no": 10,
+            "judul": "Melempar dan Menangkap"
+          },
+          {
+            "no": 11,
+            "judul": "Mengoper dan Menggiring Bola"
+          },
+          {
+            "no": 12,
+            "judul": "Kebugaran Jasmani, Aktivitas Fisik, dan Kesehatan"
+          },
+          {
+            "no": 13,
+            "judul": "Gerak Berirama"
+          },
+          {
+            "no": 14,
+            "judul": "Olahraga Senam"
+          },
+          {
+            "no": 15,
+            "judul": "Pembelajaran dengan Permainan"
+          }
+        ],
+        "catatan": "Buku saduran berbasis unit (Unit 14-31). Daftar di atas adalah unit aktivitas yang relevan untuk siswa."
+      },
+      "6": {
+        "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas VI",
+        "penulis": "Muhajir, Agus Gunawan",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/PJOK_BG_KLS_VI.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Pola Gerak Dasar melalui Permainan Invasi"
+          },
+          {
+            "no": 2,
+            "judul": "Pola Gerak Dasar melalui Permainan Net"
+          },
+          {
+            "no": 3,
+            "judul": "Pola Gerak Dasar melalui Permainan Lapangan"
+          },
+          {
+            "no": 4,
+            "judul": "Aktivitas Bela Diri Pencak Silat"
+          },
+          {
+            "no": 5,
+            "judul": "Aktivitas Gerak Dominan Senam"
+          },
+          {
+            "no": 6,
+            "judul": "Aktivitas Gerak Berirama"
+          },
+          {
+            "no": 7,
+            "judul": "Aktivitas Permainan dan Olahraga di Air"
+          },
+          {
+            "no": 8,
+            "judul": "Aktivitas Kebugaran untuk Kesehatan"
+          },
+          {
+            "no": 9,
+            "judul": "Mencegah Bahaya Narkotika, Zat-Zat Aditif, dan Obat Berbahaya Lainnya"
+          }
+        ]
+      }
+    },
+    "ipas": {
+      "3": {
+        "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+        "penulis": "Amalia Fitri, dkk.",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/IPAS-BS-KLS-III.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mari Kenali Hewan di Sekitar Kita"
+          },
+          {
+            "no": 2,
+            "judul": "Ayo, Mengenal Siklus pada Makhluk Hidup"
+          },
+          {
+            "no": 3,
+            "judul": "Hidup Bersama Alam"
+          },
+          {
+            "no": 4,
+            "judul": "Berkenalan dengan Energi"
+          },
+          {
+            "no": 5,
+            "judul": "Aku dan Lingkungan Sekitarku"
+          },
+          {
+            "no": 6,
+            "judul": "Aku Bagian dari Masyarakat"
+          },
+          {
+            "no": 7,
+            "judul": "Cerita dari Kampung Halaman"
+          },
+          {
+            "no": 8,
+            "judul": "Bentang Alam Indonesia"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas IV (Edisi Revisi)",
+        "penulis": "Amalia Fitri, Aldilla Kusumawardhani, Kristianti Fatimah, dkk.",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/IPAS_BS_KLS_IV_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mengubah Bentuk Energi"
+          },
+          {
+            "no": 2,
+            "judul": "Gaya di Sekitar Kita"
+          },
+          {
+            "no": 3,
+            "judul": "Di Sini Tempat Tinggalku!"
+          },
+          {
+            "no": 4,
+            "judul": "Iklim dan Perubahannya"
+          },
+          {
+            "no": 5,
+            "judul": "Ini Khas Daerahku!"
+          },
+          {
+            "no": 6,
+            "judul": "Peranku di Lingkungan Sekolah dan Masyarakat"
+          },
+          {
+            "no": 7,
+            "judul": "Keragaman Budaya dan Kearifan Lokal"
+          },
+          {
+            "no": 8,
+            "judul": "Menjadi Pahlawan Lingkungan"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas V (Edisi Revisi)",
+        "penulis": "Amalia Fitri Ghaniem, Ati Haviati Oktora, Maria Jeanindya Wahyudi, Ekatannia Tresnasari",
+        "tahun": 2024,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/IPAS_BS_KLS_V_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Di Mana Indonesia Berada?"
+          },
+          {
+            "no": 2,
+            "judul": "Majulah Daerahku!"
+          },
+          {
+            "no": 3,
+            "judul": "Harmoni dalam Ekosistem"
+          },
+          {
+            "no": 4,
+            "judul": "Air Sumber Kehidupan"
+          },
+          {
+            "no": 5,
+            "judul": "Daerahku yang Bersejarah"
+          },
+          {
+            "no": 6,
+            "judul": "Perubahan pada Diriku"
+          },
+          {
+            "no": 7,
+            "judul": "Bermain dengan Cahaya"
+          },
+          {
+            "no": 8,
+            "judul": "Ramai karena Bunyi"
+          }
+        ]
+      },
+      "6": {
+        "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas VI",
+        "penulis": "Amalia Fitri, Anggayudha A. Rasa, Muhammad Sholihuddin, dkk.",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/IPAS-BS-KLS-VI.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bagaimana Tubuh Kita Bergerak?"
+          },
+          {
+            "no": 2,
+            "judul": "Cerita tentang Indonesia Kita"
+          },
+          {
+            "no": 3,
+            "judul": "Pelesir Keliling Dunia"
+          },
+          {
+            "no": 4,
+            "judul": "Indonesia dan Masyarakat Dunia"
+          },
+          {
+            "no": 5,
+            "judul": "Menjelajahi Bumi dan Antariksa"
+          },
+          {
+            "no": 6,
+            "judul": "Gawat! Benarkah Energi di Bumi akan Habis?"
+          },
+          {
+            "no": 7,
+            "judul": "Bumi Kita Terancam Bahaya"
+          },
+          {
+            "no": 8,
+            "judul": "Proyek Akhir IPAS"
+          }
+        ],
+        "catatan": "Ada Panduan Guru Edisi Revisi 2025; cek buku siswa edisi revisi bila tersedia."
+      }
+    },
+    "seni_musik": {
+      "1": {
+        "judul": "Panduan Guru Seni Musik untuk SD/MI Kelas I (Edisi Revisi)",
+        "penulis": "Ayuthia Mayang Sari, Aton Rustandi Mulyana",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Musik_BG_KLS_I_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bermain dan Bernyanyi"
+          },
+          {
+            "no": 2,
+            "judul": "Tepuk Tangan dan Entakkan Kakimu"
+          },
+          {
+            "no": 3,
+            "judul": "Dengarkan dan Bunyikan"
+          },
+          {
+            "no": 4,
+            "judul": "Mari Bermain Musik"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Panduan Guru Seni Musik untuk SD/MI Kelas II (Edisi Revisi)",
+        "penulis": "Riyan Hidayatullah, Leli Kurniawati, Aton Rustandi Mulyana, Ayuthia Mayang Sari",
+        "tahun": 2024,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Musik_BG_KLS_II_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": []
+      },
+      "3": {
+        "judul": "Buku Panduan Guru Seni Musik untuk SD/MI Kelas III",
+        "penulis": "—",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni-Musik-BG-KLS-III.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": []
+      },
+      "4": {
+        "judul": "Panduan Guru Seni Musik untuk SD/MI Kelas IV (Edisi Revisi)",
+        "penulis": "Yuniasri Maya Aisyah, Andre Marino Jobs",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Musik_BG_KLS_IV_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Irama dan Ragam Alat Musik"
+          },
+          {
+            "no": 2,
+            "judul": "Birama dan Bunyi"
+          },
+          {
+            "no": 3,
+            "judul": "Melodi dan Notasi Angka"
+          },
+          {
+            "no": 4,
+            "judul": "Musik Kreasi"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Panduan Guru Seni Musik untuk SD/MI Kelas V (Edisi Revisi)",
+        "penulis": "Dani Nur Saputra, Jefry Ardyantama Putra",
+        "tahun": 2024,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Musik_BG_KLS_V_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Alat Musik Ritmis dan Melodis"
+          },
+          {
+            "no": 2,
+            "judul": "Unsur-Unsur Musik"
+          },
+          {
+            "no": 3,
+            "judul": "Apresiasi Musik"
+          },
+          {
+            "no": 4,
+            "judul": "Bermain Alat Musik Sederhana"
+          },
+          {
+            "no": 5,
+            "judul": "Menyanyikan Lagu"
+          },
+          {
+            "no": 6,
+            "judul": "Membuat Kreasi Musik Sederhana"
+          }
+        ]
+      },
+      "6": {
+        "judul": "Buku Panduan Guru Seni Musik untuk SD/MI Kelas VI",
+        "penulis": "Maylan Sofian, Rohadi Sukton Nurjamal",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni-Musik-BG-KLS-VI.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bernyanyi dengan Baik"
+          },
+          {
+            "no": 2,
+            "judul": "Bermain Alat Musik"
+          },
+          {
+            "no": 3,
+            "judul": "Membuat Karya Musik Sederhana"
+          },
+          {
+            "no": 4,
+            "judul": "Menampilkan Karya Musik"
+          }
+        ]
+      }
+    },
+    "seni_rupa": {
+      "1": {
+        "judul": "Panduan Guru Seni Rupa untuk SD/MI Kelas I (Edisi Revisi)",
+        "penulis": "Rizki Raindriati",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Rupa_BG_KLS_I_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Eksplorasi Media Berkarya Seni Rupa"
+          },
+          {
+            "no": 2,
+            "judul": "Menceritakan Hasil Pengamatan"
+          },
+          {
+            "no": 3,
+            "judul": "Menyimpulkan Karakteristik Alat dan Bahan"
+          },
+          {
+            "no": 4,
+            "judul": "Menyimpulkan Hasil Temuan Tiga Unsur Rupa di Sekitar"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas II",
+        "penulis": "Rizki Raindriati",
+        "tahun": 2021,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni-Rupa-BG-KLS-II.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Melihat dan Menggunakan Warna"
+          },
+          {
+            "no": 2,
+            "judul": "Eksplorasi Alat, Media dan Bahan"
+          },
+          {
+            "no": 3,
+            "judul": "Menggambar/Membuat Karya Cetak dari Bentuk Sekitar"
+          },
+          {
+            "no": 4,
+            "judul": "Menggambar Pemandangan dan Potret"
+          },
+          {
+            "no": 5,
+            "judul": "Menggambar Pola"
+          },
+          {
+            "no": 6,
+            "judul": "Menggunting dan Menempel Kolase"
+          },
+          {
+            "no": 7,
+            "judul": "Kolase yang Bercerita"
+          },
+          {
+            "no": 8,
+            "judul": "Melipat dan Membentuk Kertas"
+          },
+          {
+            "no": 9,
+            "judul": "Eksplorasi Bentuk 3 Dimensi"
+          },
+          {
+            "no": 10,
+            "judul": "Review dan Berkarya"
+          }
+        ],
+        "catatan": "Ada Edisi Revisi 2024 (Rizki Raindriati, dkk.); judul bab bisa berbeda."
+      },
+      "3": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SD/MI Kelas III",
+        "penulis": "Rizki Raindriati",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni-Rupa-BG-KLS-III.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Eksplorasi Garis dan Bentuk"
+          },
+          {
+            "no": 2,
+            "judul": "Eksplorasi Warna Primer dan Sekunder"
+          },
+          {
+            "no": 3,
+            "judul": "Menggambar Cerita"
+          },
+          {
+            "no": 4,
+            "judul": "Eksplorasi Komposisi"
+          },
+          {
+            "no": 5,
+            "judul": "Mengenal dan Mengeksplorasi Tekstur"
+          },
+          {
+            "no": 6,
+            "judul": "Mengenal Kesan Ruang"
+          },
+          {
+            "no": 7,
+            "judul": "Eksplorasi Bentuk Melalui Teknik Cetak"
+          },
+          {
+            "no": 8,
+            "judul": "Eksplorasi Bentuk Geometris pada Bangunan"
+          },
+          {
+            "no": 9,
+            "judul": "Eksplorasi Membuat Bentuk 3 Dimensi"
+          },
+          {
+            "no": 10,
+            "judul": "Mengapresiasi Karya Pribadi"
+          }
+        ]
+      },
+      "4": {
+        "judul": "Panduan Guru Seni Rupa untuk SD/MI Kelas IV (Edisi Revisi)",
+        "penulis": "Della Naradika, Rizki Raindriati",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Rupa_BG_KLS_IV_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Menggambar Sketsa"
+          },
+          {
+            "no": 2,
+            "judul": "Menelaah Karakteristik Alat dan Bahan"
+          },
+          {
+            "no": 3,
+            "judul": "Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi"
+          },
+          {
+            "no": 4,
+            "judul": "Membuat Konstruksi Sederhana"
+          },
+          {
+            "no": 5,
+            "judul": "Menanggapi Karya Seni Rupa"
+          },
+          {
+            "no": 6,
+            "judul": "Membuat Karya Seni yang Berdampak"
+          }
+        ]
+      },
+      "5": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas V",
+        "penulis": "—",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni-Rupa-BG-KLS-V.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": []
+      },
+      "6": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas VI",
+        "penulis": "—",
+        "tahun": 2022,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni-Rupa-BG-KLS-VI.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": []
+      }
+    },
+    "seni_tari": {
+      "1": {
+        "judul": "Panduan Guru Seni Tari untuk SD/MI Kelas I (Edisi Revisi)",
+        "penulis": "Winda Kharisma Hindri Wijaya, Dinny Devi Triana",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_I_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Bergerak dengan Rangsangan"
+          },
+          {
+            "no": 2,
+            "judul": "Gerak Tari"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Panduan Guru Seni Tari untuk SD/MI Kelas II",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_II_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda (mis. Seni-Tari-BG-KLS-III.pdf). Cari di buku.kemdikbud.go.id."
+      },
+      "3": {
+        "judul": "Panduan Guru Seni Tari untuk SD/MI Kelas III",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_III_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda (mis. Seni-Tari-BG-KLS-III.pdf). Cari di buku.kemdikbud.go.id."
+      },
+      "4": {
+        "judul": "Panduan Guru Seni Tari untuk SD/MI Kelas IV",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_IV_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda (mis. Seni-Tari-BG-KLS-III.pdf). Cari di buku.kemdikbud.go.id."
+      },
+      "5": {
+        "judul": "Panduan Guru Seni Tari untuk SD/MI Kelas V",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_V_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda (mis. Seni-Tari-BG-KLS-III.pdf). Cari di buku.kemdikbud.go.id."
+      },
+      "6": {
+        "judul": "Panduan Guru Seni Tari untuk SD/MI Kelas VI",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_VI_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda (mis. Seni-Tari-BG-KLS-III.pdf). Cari di buku.kemdikbud.go.id."
+      }
+    },
+    "seni_teater": {
+      "1": {
+        "judul": "Panduan Guru Seni Teater untuk SD/MI Kelas I (Edisi Revisi)",
+        "penulis": "Musthofa Kamal, Rifqi Risnadyatul Hudha",
+        "tahun": 2023,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Teater_BG_KLS_I_Rev.pdf",
+        "status_verifikasi": "terverifikasi",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mengenal Dunia Teater"
+          },
+          {
+            "no": 2,
+            "judul": "Serunya Bermain Tablo"
+          },
+          {
+            "no": 3,
+            "judul": "Serunya Bermain Pantomim"
+          },
+          {
+            "no": 4,
+            "judul": "Berkreasi dan Berkolaborasi"
+          }
+        ]
+      },
+      "2": {
+        "judul": "Panduan Guru Seni Teater untuk SD/MI Kelas II",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Teater_BG_KLS_II_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda. Cari di buku.kemdikbud.go.id."
+      },
+      "3": {
+        "judul": "Panduan Guru Seni Teater untuk SD/MI Kelas III",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Teater_BG_KLS_III_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda. Cari di buku.kemdikbud.go.id."
+      },
+      "4": {
+        "judul": "Panduan Guru Seni Teater untuk SD/MI Kelas IV",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Teater_BG_KLS_IV_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda. Cari di buku.kemdikbud.go.id."
+      },
+      "5": {
+        "judul": "Panduan Guru Seni Teater untuk SD/MI Kelas V",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Teater_BG_KLS_V_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda. Cari di buku.kemdikbud.go.id."
+      },
+      "6": {
+        "judul": "Panduan Guru Seni Teater untuk SD/MI Kelas VI",
+        "penulis": "—",
+        "tahun": null,
+        "sumber_url": "https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Seni_Teater_BG_KLS_VI_Rev.pdf",
+        "status_verifikasi": "perlu_verifikasi",
+        "bab": [],
+        "catatan": "Nama file bisa berbeda. Cari di buku.kemdikbud.go.id."
+      }
+    },
+    "informatika": {
+      "1": {
+        "judul": "Informatika SD Kelas 1 — rancangan muatan tambahan sekolah (YPK/Vidatra)",
+        "penulis": "Rancangan Nalar ID",
+        "tahun": null,
+        "sumber_url": null,
+        "status_verifikasi": "rancangan_sekolah",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mengenal Komputer dan Bagian-Bagiannya"
+          },
+          {
+            "no": 2,
+            "judul": "Memakai Mouse dan Keyboard"
+          },
+          {
+            "no": 3,
+            "judul": "Urutan Langkah (Algoritma Tanpa Komputer)"
+          },
+          {
+            "no": 4,
+            "judul": "Mengelompokkan dan Menemukan Pola"
+          },
+          {
+            "no": 5,
+            "judul": "Aman Memakai Gawai Bersama Orang Tua"
+          }
+        ],
+        "catatan": "Tidak ada buku teks resmi Informatika SD dari Kemendikbud. Silabus ini rancangan aplikasi, wajib dicocokkan dengan buku/silabus yang dipakai sekolah. Kelas 5-6 diselaraskan dengan elemen KKA Fase C."
+      },
+      "2": {
+        "judul": "Informatika SD Kelas 2 — rancangan muatan tambahan sekolah (YPK/Vidatra)",
+        "penulis": "Rancangan Nalar ID",
+        "tahun": null,
+        "sumber_url": null,
+        "status_verifikasi": "rancangan_sekolah",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Algoritma dalam Kegiatan Sehari-hari"
+          },
+          {
+            "no": 2,
+            "judul": "Perintah Arah di Petak (Unplugged)"
+          },
+          {
+            "no": 3,
+            "judul": "Mengenal Ikon dan Aplikasi"
+          },
+          {
+            "no": 4,
+            "judul": "Menyimpan dan Membuka Karya Digital"
+          },
+          {
+            "no": 5,
+            "judul": "Sopan Santun di Dunia Digital"
+          }
+        ],
+        "catatan": "Tidak ada buku teks resmi Informatika SD dari Kemendikbud. Silabus ini rancangan aplikasi, wajib dicocokkan dengan buku/silabus yang dipakai sekolah. Kelas 5-6 diselaraskan dengan elemen KKA Fase C."
+      },
+      "3": {
+        "judul": "Informatika SD Kelas 3 — rancangan muatan tambahan sekolah (YPK/Vidatra)",
+        "penulis": "Rancangan Nalar ID",
+        "tahun": null,
+        "sumber_url": null,
+        "status_verifikasi": "rancangan_sekolah",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Memecah Masalah Menjadi Bagian Kecil (Dekomposisi)"
+          },
+          {
+            "no": 2,
+            "judul": "Pola dan Perulangan"
+          },
+          {
+            "no": 3,
+            "judul": "Pemrograman Blok Pertama"
+          },
+          {
+            "no": 4,
+            "judul": "Mengetik dengan Sepuluh Jari Dasar"
+          },
+          {
+            "no": 5,
+            "judul": "Data Sederhana dalam Tabel"
+          }
+        ],
+        "catatan": "Tidak ada buku teks resmi Informatika SD dari Kemendikbud. Silabus ini rancangan aplikasi, wajib dicocokkan dengan buku/silabus yang dipakai sekolah. Kelas 5-6 diselaraskan dengan elemen KKA Fase C."
+      },
+      "4": {
+        "judul": "Informatika SD Kelas 4 — rancangan muatan tambahan sekolah (YPK/Vidatra)",
+        "penulis": "Rancangan Nalar ID",
+        "tahun": null,
+        "sumber_url": null,
+        "status_verifikasi": "rancangan_sekolah",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Mengambil Inti Masalah (Abstraksi)"
+          },
+          {
+            "no": 2,
+            "judul": "Perulangan pada Pemrograman Blok"
+          },
+          {
+            "no": 3,
+            "judul": "Mengolah Kata Dasar"
+          },
+          {
+            "no": 4,
+            "judul": "Mencari Informasi dengan Bijak"
+          },
+          {
+            "no": 5,
+            "judul": "Menjaga Akun dan Kata Sandi"
+          }
+        ],
+        "catatan": "Tidak ada buku teks resmi Informatika SD dari Kemendikbud. Silabus ini rancangan aplikasi, wajib dicocokkan dengan buku/silabus yang dipakai sekolah. Kelas 5-6 diselaraskan dengan elemen KKA Fase C."
+      },
+      "5": {
+        "judul": "Informatika SD Kelas 5 — rancangan muatan tambahan sekolah (YPK/Vidatra)",
+        "penulis": "Rancangan Nalar ID",
+        "tahun": null,
+        "sumber_url": null,
+        "status_verifikasi": "rancangan_sekolah",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Berpikir Komputasional"
+          },
+          {
+            "no": 2,
+            "judul": "Percabangan Jika–Maka pada Pemrograman Blok"
+          },
+          {
+            "no": 3,
+            "judul": "Literasi Digital"
+          },
+          {
+            "no": 4,
+            "judul": "Mengenal Kecerdasan Artifisial di Sekitar Kita"
+          },
+          {
+            "no": 5,
+            "judul": "Etika Memakai Kecerdasan Artifisial"
+          }
+        ],
+        "catatan": "Tidak ada buku teks resmi Informatika SD dari Kemendikbud. Silabus ini rancangan aplikasi, wajib dicocokkan dengan buku/silabus yang dipakai sekolah. Kelas 5-6 diselaraskan dengan elemen KKA Fase C."
+      },
+      "6": {
+        "judul": "Informatika SD Kelas 6 — rancangan muatan tambahan sekolah (YPK/Vidatra)",
+        "penulis": "Rancangan Nalar ID",
+        "tahun": null,
+        "sumber_url": null,
+        "status_verifikasi": "rancangan_sekolah",
+        "bab": [
+          {
+            "no": 1,
+            "judul": "Variabel dan Event pada Pemrograman Blok"
+          },
+          {
+            "no": 2,
+            "judul": "Mengumpulkan dan Menganalisis Data"
+          },
+          {
+            "no": 3,
+            "judul": "Cara Mesin Belajar dari Contoh"
+          },
+          {
+            "no": 4,
+            "judul": "Memanfaatkan Kecerdasan Artifisial dengan Bertanggung Jawab"
+          },
+          {
+            "no": 5,
+            "judul": "Proyek Digital Akhir"
+          }
+        ],
+        "catatan": "Tidak ada buku teks resmi Informatika SD dari Kemendikbud. Silabus ini rancangan aplikasi, wajib dicocokkan dengan buku/silabus yang dipakai sekolah. Kelas 5-6 diselaraskan dengan elemen KKA Fase C."
+      }
+    }
+  }
+}
